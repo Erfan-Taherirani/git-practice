@@ -40,3 +40,5 @@ def div(a:float, b:float) -> float:
     :return: is the division of a & b
     """
     return a / b
+
+2
